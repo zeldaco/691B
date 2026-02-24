@@ -1,0 +1,2 @@
+# 691B
+EEG Hackathon
